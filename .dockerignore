@@ -1,0 +1,12 @@
+# Never copy secrets into the image: the host provides them as env vars.
+.env
+.env.*
+
+# Installed fresh inside the image by `npm ci`.
+node_modules
+
+.git
+.gitignore
+*.log
+Dockerfile
+.dockerignore
